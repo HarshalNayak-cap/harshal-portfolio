@@ -1,5 +1,13 @@
 # Harshal Nayak — Portfolio
 
+<p align="center">
+  <a href="https://harshalnayak-cap.github.io/harshal-portfolio/">
+    <img src="https://img.shields.io/badge/🌐_VIEW_LIVE_PORTFOLIO-Visit_Website-2ea44f?style=for-the-badge" alt="View Live Portfolio" />
+  </a>
+</p>
+
+**Live website:** [Harshal's Live Portfolio](https://harshalnayak-cap.github.io/harshal-portfolio/)
+
 Responsive portfolio for Harshal Nayak, based on the LinkedIn profile details visible in the supplied screenshot.
 
 ## Focus
