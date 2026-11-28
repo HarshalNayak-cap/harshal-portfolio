@@ -1,24 +1,20 @@
 # Harshal Nayak — Portfolio
 
-A responsive personal portfolio focused on Data Analytics, MIS Reporting, Business Intelligence, and Telecom Operations.
+Responsive portfolio for Harshal Nayak, based on the LinkedIn profile details visible in the supplied screenshot.
 
-## Stack
-- Semantic HTML5
-- CSS3 (responsive layouts, gradients, motion, mobile navigation)
-- Vanilla JavaScript
+## Focus
+Data Analytics · Data Science · Business Intelligence · Python · SQL · Power BI · Machine Learning · Statistics
+
+## Files
+- `index.html` — profile, experience, education, project, skills, certifications, and languages
+- `style.css` — responsive dark theme
+- `script.js` — mobile navigation, current year, and scroll reveal
 
 ## Run locally
-Open `index.html` in a browser.
+Open `index.html` in a browser, or run `python3 -m http.server 8000`.
 
-## Deploy with GitHub Pages
-1. Open repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/(root)**, then Save.
-4. After deployment, the site will be available at `https://harshalnayak-cap.github.io/harshal-portfolio/`.
+## GitHub Pages
+Repository Settings → Pages → Deploy from a branch → `main` → `/(root)`.
 
-## Profile links
-- GitHub: https://github.com/HarshalNayak-cap
-- LinkedIn: https://www.linkedin.com/in/harshal-nayak-a24193253/
-
-## Content accuracy
-Some employment dates, exact role title, and education institution details are intentionally left for confirmation. Please verify all project descriptions and certification names before using this portfolio for job applications.
+## Profile source notes
+The content follows the LinkedIn screenshot supplied for this update. The screenshot shows two Data Analyst entries at Rajeshwari Infotel, a Customer Service Associate role at VCOSMOS, two of five education entries, two of seven certifications, one project, and two of 46 skills. Some dates and details appear unusual or overlapping in the source profile and have been preserved rather than silently corrected. Please verify them on LinkedIn before using the portfolio for formal applications.
